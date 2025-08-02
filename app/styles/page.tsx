@@ -174,8 +174,8 @@ export default function StylesPage() {
             media.
           </p>
           <blockquote className="border-l-4 border-gray-300 pl-4 italic text-gray-600">
-            "Typography is the craft of endowing human language with a durable
-            visual form." - Robert Bringhurst
+            &ldquo;Typography is the craft of endowing human language with a
+            durable visual form.&rdquo; - Robert Bringhurst
           </blockquote>
           <p>
             Inter was designed by Rasmus Andersson specifically for computer
